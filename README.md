@@ -12,6 +12,8 @@ code-video turns a topic, a design, and a format into an MP4 drawn entirely in c
 
 An agent skill that researches a topic and turns it into a short video drawn entirely in code. Give it a topic and a style (one of the presets below, any site's DESIGN.md, or a look described in your own words) and get an MP4. No video-generation model and no stock footage: the agent writes the scenes, renders them frame by frame, and hands you the file.
 
+**Featured in** [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills), [awesome-opus-video-skills](https://github.com/ismoshushi/awesome-opus-video-skills), and [awesome-ai-creative-skills](https://github.com/xuxufei12/awesome-ai-creative-skills).
+
 ## How it works
 
 1. **Everything is code.** Each frame is a function of time drawn on an HTML canvas, captured by headless Chrome, and encoded by ffmpeg. Music and sound effects are synthesized in code too, so the same input always renders the same video.

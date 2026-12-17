@@ -12,6 +12,8 @@ code-video는 주제, 디자인, 형식을 받아 전부 코드로 그린 MP4로
 
 주제를 조사해 짧은 영상을 전부 코드로 그려 주는 에이전트 스킬입니다. 주제와 화풍(아래 프리셋, 아무 사이트의 DESIGN.md, 또는 말로 설명한 어떤 느낌이든)을 주면 MP4가 나옵니다. 영상 생성 모델도, 스톡 영상도 쓰지 않습니다. 에이전트가 장면을 코드로 짜고, 한 프레임씩 렌더해서 MP4로 건네줍니다.
 
+**소개된 곳:** [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills), [awesome-opus-video-skills](https://github.com/ismoshushi/awesome-opus-video-skills), [awesome-ai-creative-skills](https://github.com/xuxufei12/awesome-ai-creative-skills)
+
 ## 동작 원리
 
 1. **전부 코드입니다.** 매 프레임을 "시간 t일 때의 그림"으로 HTML 캔버스에 그리고, headless Chrome으로 찍어 ffmpeg로 인코딩합니다. 음악과 효과음도 코드로 합성하기 때문에 같은 입력이면 늘 같은 영상이 나옵니다.
