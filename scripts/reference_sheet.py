@@ -2,8 +2,10 @@
 
     uv run --with pillow python reference_sheet.py <key> <video.mp4> <out.jpg>
 
-<key> is the file name in docs/styles/ (handdrawn, motion, sand, lyric, beat, uimorph).
+<key> is a style's file name. Its reference is docs/styles/<key>.jpg (four frames of the original), else
+$CODE_VIDEO_REFS/<key>.mp4 (a full example video), else docs/gallery/<key>.gif (a few seconds of one).
 """
+import os
 import pathlib
 import subprocess
 import sys
@@ -27,11 +29,16 @@ def frames(video, n):
 
 
 def main(key, video, out):
-    ref = pathlib.Path(__file__).resolve().parent.parent / "docs" / "styles" / f"{key}.jpg"
-    if not ref.exists():
-        raise SystemExit(f"no reference frames: {ref}")
-    strip = Image.open(ref).convert("RGB")
-    orig = [strip.crop((strip.width * i // 4, 0, strip.width * (i + 1) // 4, strip.height)).resize((TW, TH)) for i in range(4)]
+    docs = pathlib.Path(__file__).resolve().parent.parent / "docs"
+    places = [docs / "styles" / f"{key}.jpg", pathlib.Path(os.environ.get("CODE_VIDEO_REFS", "/nonexistent")) / f"{key}.mp4", docs / "gallery" / f"{key}.gif"]
+    ref = next((p for p in places if p.exists()), None)
+    if ref is None:
+        raise SystemExit(f"no reference for '{key}': looked for " + ", ".join(map(str, places)))
+    if ref.suffix == ".jpg":
+        strip = Image.open(ref).convert("RGB")
+        orig = [strip.crop((strip.width * i // 4, 0, strip.width * (i + 1) // 4, strip.height)).resize((TW, TH)) for i in range(4)]
+    else:
+        orig = frames(str(ref), 4)
     mine = frames(video, N)
     sheet = Image.new("RGB", (TW * 4, 40 + TH + 40 + TH * 2), "#111")
     d = ImageDraw.Draw(sheet)

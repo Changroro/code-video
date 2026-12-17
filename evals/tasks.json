@@ -1,0 +1,446 @@
+[
+ {
+  "id": "skill-handdrawn-30",
+  "topic": "code-video, the agent skill at https://github.com/Changroro/code-video",
+  "design": "hand-drawn",
+  "video": "30 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 30
+ },
+ {
+  "id": "python-news-ko-vertical-15",
+  "topic": "the Python 3.14 release, https://docs.python.org/3.14/whatsnew/3.14.html",
+  "design": "breaking-news broadcast",
+  "video": "15 s, 9:16 1080x1920, 30 fps, Korean",
+  "seconds": 15
+ },
+ {
+  "id": "sqlite-free-30",
+  "topic": "SQLite, https://sqlite.org",
+  "design": "any look you think fits the topic",
+  "video": "30 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 30
+ },
+ {
+  "id": "threejs-3d-15",
+  "topic": "Three.js, https://threejs.org",
+  "design": "a 3D scene: one continuous camera move through a small built world",
+  "video": "15 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 15
+ },
+ {
+  "id": "style-handdrawn-figma",
+  "topic": "Figma, https://www.figma.com",
+  "design": "hand-drawn",
+  "video": "30 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 30,
+  "reference": "handdrawn"
+ },
+ {
+  "id": "style-motion-linear",
+  "topic": "Linear, https://linear.app",
+  "design": "brand motion graphics",
+  "video": "30 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 30,
+  "reference": "motion"
+ },
+ {
+  "id": "style-sand-wikipedia",
+  "topic": "the history of Wikipedia, https://www.wikipedia.org",
+  "design": "sand art",
+  "video": "30 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 30,
+  "reference": "sand"
+ },
+ {
+  "id": "style-lyric-dns",
+  "topic": "how DNS works",
+  "design": "lyric music video",
+  "video": "30 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 30,
+  "reference": "lyric"
+ },
+ {
+  "id": "style-uimorph-duolingo",
+  "topic": "Duolingo, https://www.duolingo.com",
+  "design": "UI morph",
+  "video": "15 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 15,
+  "reference": "uimorph"
+ },
+ {
+  "id": "style-comicbook",
+  "topic": "the Rust programming language, https://www.rust-lang.org",
+  "design": "comic book",
+  "video": "30 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 30,
+  "reference": "comicbook"
+ },
+ {
+  "id": "style-detective",
+  "topic": "why the Leaning Tower of Pisa leans",
+  "design": "detective evidence board",
+  "video": "30 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 30,
+  "reference": "detective"
+ },
+ {
+  "id": "style-documentary",
+  "topic": "the history of the QWERTY keyboard",
+  "design": "documentary",
+  "video": "30 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 30,
+  "reference": "documentary"
+ },
+ {
+  "id": "style-museum",
+  "topic": "the history of the floppy disk",
+  "design": "museum exhibit",
+  "video": "30 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 30,
+  "reference": "museum"
+ },
+ {
+  "id": "style-news",
+  "topic": "the Python 3.14 release, https://docs.python.org/3.14/whatsnew/3.14.html",
+  "design": "breaking-news broadcast",
+  "video": "30 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 30,
+  "reference": "news"
+ },
+ {
+  "id": "style-storybook",
+  "topic": "how bees make honey",
+  "design": "storybook",
+  "video": "30 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 30,
+  "reference": "storybook"
+ },
+ {
+  "id": "style-rpg",
+  "topic": "Git, https://git-scm.com",
+  "design": "RPG quest",
+  "video": "30 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 30,
+  "reference": "rpg"
+ },
+ {
+  "id": "style-weather",
+  "topic": "Vercel, https://vercel.com",
+  "design": "weather forecast",
+  "video": "30 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 30,
+  "reference": "weather"
+ },
+ {
+  "id": "style-infomercial",
+  "topic": "Obsidian, https://obsidian.md",
+  "design": "infomercial",
+  "video": "30 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 30,
+  "reference": "infomercial"
+ },
+ {
+  "id": "style-sports",
+  "topic": "Bun against Node.js, https://bun.sh",
+  "design": "sports broadcast",
+  "video": "30 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 30,
+  "reference": "sports"
+ },
+ {
+  "id": "style-manual",
+  "topic": "Docker, https://www.docker.com",
+  "design": "assembly manual",
+  "video": "30 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 30,
+  "reference": "manual"
+ },
+ {
+  "id": "style-whiteboard",
+  "topic": "how HTTPS works",
+  "design": "whiteboard lecture",
+  "video": "30 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 30,
+  "reference": "whiteboard"
+ },
+ {
+  "id": "style-trailer",
+  "topic": "SQLite, https://sqlite.org",
+  "design": "movie trailer",
+  "video": "30 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 30,
+  "reference": "trailer"
+ },
+ {
+  "id": "style-mathlecture",
+  "topic": "Big-O notation",
+  "design": "chalkboard math lecture",
+  "video": "30 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 30,
+  "reference": "mathlecture"
+ },
+ {
+  "id": "style-clay",
+  "topic": "Raspberry Pi, https://www.raspberrypi.com",
+  "design": "clay render",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "clay"
+ },
+ {
+  "id": "style-exploded",
+  "topic": "Kubernetes, https://kubernetes.io",
+  "design": "exploded view (3D)",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "exploded"
+ },
+ {
+  "id": "style-water",
+  "topic": "Tailscale, https://tailscale.com",
+  "design": "water surface",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "water"
+ },
+ {
+  "id": "style-glass",
+  "topic": "Arc browser, https://arc.net",
+  "design": "glass and chrome",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "glass"
+ },
+ {
+  "id": "style-lowpoly",
+  "topic": "Godot Engine, https://godotengine.org",
+  "design": "low-poly 3D",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "lowpoly"
+ },
+ {
+  "id": "style-pointcloud",
+  "topic": "PostgreSQL, https://www.postgresql.org",
+  "design": "point cloud",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "pointcloud"
+ },
+ {
+  "id": "style-papercut",
+  "topic": "Notion, https://www.notion.com",
+  "design": "layered papercut",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "papercut"
+ },
+ {
+  "id": "style-wireframe",
+  "topic": "Blender, https://www.blender.org",
+  "design": "neon wireframe",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "wireframe"
+ },
+ {
+  "id": "style-toon",
+  "topic": "Discord, https://discord.com",
+  "design": "cel-shaded 3D",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "toon"
+ },
+ {
+  "id": "style-voxel",
+  "topic": "Homebrew, https://brew.sh",
+  "design": "voxel",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "voxel"
+ },
+ {
+  "id": "style-toy",
+  "topic": "Tailwind CSS, https://tailwindcss.com",
+  "design": "toy blocks",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "toy"
+ },
+ {
+  "id": "style-liquid",
+  "topic": "Stripe, https://stripe.com",
+  "design": "liquid metal",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "liquid"
+ },
+ {
+  "id": "style-inflate",
+  "topic": "Slack, https://slack.com",
+  "design": "inflated 3D",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "inflate"
+ },
+ {
+  "id": "style-hologram",
+  "topic": "OpenTelemetry, https://opentelemetry.io",
+  "design": "hologram",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "hologram"
+ },
+ {
+  "id": "style-hatching",
+  "topic": "Markdown, https://daringfireball.net/projects/markdown/",
+  "design": "pencil hatching",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "hatching"
+ },
+ {
+  "id": "style-fractal",
+  "topic": "WebAssembly, https://webassembly.org",
+  "design": "raymarched fractal",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "fractal"
+ },
+ {
+  "id": "style-felt",
+  "topic": "Mastodon, https://joinmastodon.org",
+  "design": "felt and stitch",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "felt"
+ },
+ {
+  "id": "style-turntable",
+  "topic": "Framework Laptop, https://frame.work",
+  "design": "turntable",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "turntable"
+ },
+ {
+  "id": "style-assemble",
+  "topic": "npm, https://www.npmjs.com",
+  "design": "self-assembly",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "assemble"
+ },
+ {
+  "id": "style-isometric",
+  "topic": "Home Assistant, https://www.home-assistant.io",
+  "design": "isometric miniature",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "isometric"
+ },
+ {
+  "id": "style-uicards",
+  "topic": "Supabase, https://supabase.com",
+  "design": "floating UI cards",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "uicards"
+ },
+ {
+  "id": "style-type3d",
+  "topic": "the Go programming language, https://go.dev",
+  "design": "3D kinetic type",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "type3d"
+ },
+ {
+  "id": "style-morph",
+  "topic": "Svelte, https://svelte.dev",
+  "design": "shape morph",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "morph"
+ },
+ {
+  "id": "style-zoom",
+  "topic": "IPv6 and the size of its address space",
+  "design": "scale jump",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "zoom"
+ },
+ {
+  "id": "style-datascape",
+  "topic": "PyPI, https://pypi.org",
+  "design": "data sculpture",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "datascape"
+ },
+ {
+  "id": "style-globe",
+  "topic": "Cloudflare, https://www.cloudflare.com",
+  "design": "globe routes",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "globe"
+ },
+ {
+  "id": "style-chain",
+  "topic": "GitHub Actions, https://github.com/features/actions",
+  "design": "chain reaction",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "chain"
+ },
+ {
+  "id": "style-tiltshift",
+  "topic": "OpenStreetMap, https://www.openstreetmap.org",
+  "design": "tilt-shift miniature",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "tiltshift"
+ },
+ {
+  "id": "style-cinematic",
+  "topic": "the Linux kernel, https://kernel.org",
+  "design": "cinematic 3D",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "cinematic"
+ },
+ {
+  "id": "style-glitch",
+  "topic": "VLC media player, https://www.videolan.org/vlc/",
+  "design": "glitch VHS",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "glitch"
+ },
+ {
+  "id": "style-ascii",
+  "topic": "Vim, https://www.vim.org",
+  "design": "ASCII render",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "ascii"
+ },
+ {
+  "id": "style-halftone",
+  "topic": "Firefox, https://www.mozilla.org/firefox/",
+  "design": "halftone print",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "halftone"
+ },
+ {
+  "id": "style-retro3d",
+  "topic": "Redis, https://redis.io",
+  "design": "retro low-res 3D",
+  "video": "20 s, 16:9 1920x1080, 30 fps, English",
+  "seconds": 20,
+  "reference": "retro3d"
+ }
+]
