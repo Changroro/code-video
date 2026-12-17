@@ -10,7 +10,7 @@ English | [한국어](README.ko.md)
 
 code-video turns a topic, a design, and a format into an MP4 drawn entirely in code. It is designed to work with both Claude Opus 5.5 and Claude Sonnet 5.5.
 
-An agent skill that researches a topic and turns it into a short video drawn entirely in code. Give it a topic and a style (one of the presets below, any site's DESIGN.md, or a look described in your own words) and get an MP4. No video-generation model and no stock footage: the agent writes the scenes, renders them frame by frame, and hands you the file.
+An agent skill that researches a topic and turns it into a short video drawn entirely in code. Give it a topic and a style (one of the 2D or 3D presets below, any site's DESIGN.md, or a look described in your own words) and get an MP4. No video-generation model and no stock footage: the agent writes the scenes, renders them frame by frame, and hands you the file.
 
 **Featured in** [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills), [awesome-opus-video-skills](https://github.com/ismoshushi/awesome-opus-video-skills), and [awesome-ai-creative-skills](https://github.com/xuxufei12/awesome-ai-creative-skills).
 
@@ -186,6 +186,7 @@ Ask your agent for a video. Name a style if you already know it, or let it sugge
 - "Make a sand-art video of our company's history"
 - "Compare our two plans in the arcade style"
 - "Make a comic-style launch video for our app"
+- "Make a 20-second video about our API in the glass and chrome style"
 
 A higher reasoning effort for the agent tends to give more detailed motion.
 

@@ -10,7 +10,7 @@
 
 code-video는 주제, 디자인, 형식을 받아 전부 코드로 그린 MP4로 만들어 줍니다. Claude Opus 5.5와 Claude Sonnet 5.5 두 모델에서 모두 사용할 수 있습니다.
 
-주제를 조사해 짧은 영상을 전부 코드로 그려 주는 에이전트 스킬입니다. 주제와 화풍(아래 프리셋, 아무 사이트의 DESIGN.md, 또는 말로 설명한 어떤 느낌이든)을 주면 MP4가 나옵니다. 영상 생성 모델도, 스톡 영상도 쓰지 않습니다. 에이전트가 장면을 코드로 짜고, 한 프레임씩 렌더해서 MP4로 건네줍니다.
+주제를 조사해 짧은 영상을 전부 코드로 그려 주는 에이전트 스킬입니다. 주제와 화풍(아래 2D·3D 프리셋, 아무 사이트의 DESIGN.md, 또는 말로 설명한 어떤 느낌이든)을 주면 MP4가 나옵니다. 영상 생성 모델도, 스톡 영상도 쓰지 않습니다. 에이전트가 장면을 코드로 짜고, 한 프레임씩 렌더해서 MP4로 건네줍니다.
 
 **소개된 곳:** [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills), [awesome-opus-video-skills](https://github.com/ismoshushi/awesome-opus-video-skills), [awesome-ai-creative-skills](https://github.com/xuxufei12/awesome-ai-creative-skills)
 
@@ -186,6 +186,7 @@ git clone https://github.com/Changroro/code-video ~/.codex/skills/code-video    
 - "우리 회사 연혁을 모래 그림 영상으로 만들어줘"
 - "요금제 두 개를 아케이드 화풍으로 비교해줘"
 - "우리 앱 출시 영상을 코믹스 화풍으로 만들어줘"
+- "우리 API 소개 영상을 글래스 & 크롬 화풍으로 20초짜리로 만들어줘"
 
 에이전트의 추론 강도를 높이면 움직임이 더 섬세해지는 편입니다.
 
