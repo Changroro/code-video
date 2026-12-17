@@ -10,13 +10,13 @@ English | [한국어](README.ko.md)
 
 code-video turns a topic, a design, and a format into an MP4 drawn entirely in code. It is designed to work with both Claude Opus 5.5 and Claude Sonnet 5.5.
 
-An agent skill that researches a topic and turns it into a short video drawn entirely in code. Give it a topic and a style (one of the presets below, any site's DESIGN.md, or a look described in your own words) and get an MP4. No video-generation model and no stock footage: the agent writes the scenes, renders them frame by frame, and hands you the file.
+An agent skill that researches a topic and turns it into a short video drawn entirely in code. Give it a topic and a style (one of the 2D or 3D presets below, any site's DESIGN.md, or a look described in your own words) and get an MP4. No video-generation model and no stock footage: the agent writes the scenes, renders them frame by frame, and hands you the file.
 
 **Featured in** [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills), [awesome-opus-video-skills](https://github.com/ismoshushi/awesome-opus-video-skills), and [awesome-ai-creative-skills](https://github.com/xuxufei12/awesome-ai-creative-skills).
 
 ## How it works
 
-1. **Everything is code.** Each frame is a function of time drawn on an HTML canvas, captured by headless Chrome, and encoded by ffmpeg. Music and sound effects are synthesized in code too, so the same input always renders the same video.
+1. **Everything is code.** Each frame is a function of time drawn on an HTML canvas (2D, or WebGL for the 3D styles), captured by headless Chrome, and encoded by ffmpeg. Music and sound effects are synthesized in code too, so the same input always renders the same video.
 2. **Research first.** The agent collects about ten facts with sources and takes the palette and fonts from the brand. Every number on screen has a source.
 3. **Design, research, format.** You give the look (a style, a brand preset, any site's DESIGN.md, or any look in your own words), the topic, and the length, frame, and language. The agent writes the story that fits and shows you a short plan before it builds.
 4. **Few rules, on purpose.** The skill hands the agent the look and one hard rule (sourced numbers) and leaves the story to it. In our A/B test, cutting the process rules made a video 23–51% cheaper with no visible drop in quality.
@@ -91,6 +91,67 @@ The brand-style presets borrow only the public design language of each site; thi
 </tr>
 </table>
 
+### 3D
+
+3D styles are drawn with WebGL and Three.js on the same engine, on the graphics card when the machine has one. Each clip is a few seconds from a test video on a different topic, made by a fresh agent given only this skill, a topic, and the name of the style. The products shown are test topics; this project is not affiliated with them.
+
+<table>
+<tr>
+<td width="25%" align="center" valign="bottom"><b>Clay render</b><br><img src="docs/gallery/clay.gif" width="100%" alt="Clay render"></td>
+<td width="25%" align="center" valign="bottom"><b>Low-poly</b><br><img src="docs/gallery/lowpoly.gif" width="100%" alt="Low-poly"></td>
+<td width="25%" align="center" valign="bottom"><b>Cel-shaded</b><br><img src="docs/gallery/toon.gif" width="100%" alt="Cel-shaded"></td>
+<td width="25%" align="center" valign="bottom"><b>Voxel</b><br><img src="docs/gallery/voxel.gif" width="100%" alt="Voxel"></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="bottom"><b>Toy blocks</b><br><img src="docs/gallery/toy.gif" width="100%" alt="Toy blocks"></td>
+<td width="25%" align="center" valign="bottom"><b>Glass and chrome</b><br><img src="docs/gallery/glass.gif" width="100%" alt="Glass and chrome"></td>
+<td width="25%" align="center" valign="bottom"><b>Liquid metal</b><br><img src="docs/gallery/liquid.gif" width="100%" alt="Liquid metal"></td>
+<td width="25%" align="center" valign="bottom"><b>Inflated</b><br><img src="docs/gallery/inflate.gif" width="100%" alt="Inflated"></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="bottom"><b>Felt and stitch</b><br><img src="docs/gallery/felt.gif" width="100%" alt="Felt and stitch"></td>
+<td width="25%" align="center" valign="bottom"><b>Layered papercut</b><br><img src="docs/gallery/papercut.gif" width="100%" alt="Layered papercut"></td>
+<td width="25%" align="center" valign="bottom"><b>Pencil hatching</b><br><img src="docs/gallery/hatching.gif" width="100%" alt="Pencil hatching"></td>
+<td width="25%" align="center" valign="bottom"><b>Halftone print</b><br><img src="docs/gallery/halftone.gif" width="100%" alt="Halftone print"></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="bottom"><b>Point cloud</b><br><img src="docs/gallery/pointcloud.gif" width="100%" alt="Point cloud"></td>
+<td width="25%" align="center" valign="bottom"><b>Neon wireframe</b><br><img src="docs/gallery/wireframe.gif" width="100%" alt="Neon wireframe"></td>
+<td width="25%" align="center" valign="bottom"><b>Hologram</b><br><img src="docs/gallery/hologram.gif" width="100%" alt="Hologram"></td>
+<td width="25%" align="center" valign="bottom"><b>Raymarched fractal</b><br><img src="docs/gallery/fractal.gif" width="100%" alt="Raymarched fractal"></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="bottom"><b>Water surface</b><br><img src="docs/gallery/water.gif" width="100%" alt="Water surface"></td>
+<td width="25%" align="center" valign="bottom"><b>ASCII render</b><br><img src="docs/gallery/ascii.gif" width="100%" alt="ASCII render"></td>
+<td width="25%" align="center" valign="bottom"><b>Retro low-res 3D</b><br><img src="docs/gallery/retro3d.gif" width="100%" alt="Retro low-res 3D"></td>
+<td width="25%" align="center" valign="bottom"><b>Glitch VHS</b><br><img src="docs/gallery/glitch.gif" width="100%" alt="Glitch VHS"></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="bottom"><b>Cinematic 3D</b><br><img src="docs/gallery/cinematic.gif" width="100%" alt="Cinematic 3D"></td>
+<td width="25%" align="center" valign="bottom"><b>Tilt-shift miniature</b><br><img src="docs/gallery/tiltshift.gif" width="100%" alt="Tilt-shift miniature"></td>
+<td width="25%" align="center" valign="bottom"><b>Isometric miniature</b><br><img src="docs/gallery/isometric.gif" width="100%" alt="Isometric miniature"></td>
+<td width="25%" align="center" valign="bottom"><b>Turntable</b><br><img src="docs/gallery/turntable.gif" width="100%" alt="Turntable"></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="bottom"><b>Exploded view</b><br><img src="docs/gallery/exploded.gif" width="100%" alt="Exploded view"></td>
+<td width="25%" align="center" valign="bottom"><b>Self-assembly</b><br><img src="docs/gallery/assemble.gif" width="100%" alt="Self-assembly"></td>
+<td width="25%" align="center" valign="bottom"><b>Shape morph</b><br><img src="docs/gallery/morph.gif" width="100%" alt="Shape morph"></td>
+<td width="25%" align="center" valign="bottom"><b>Scale jump</b><br><img src="docs/gallery/zoom.gif" width="100%" alt="Scale jump"></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="bottom"><b>Chain reaction</b><br><img src="docs/gallery/chain.gif" width="100%" alt="Chain reaction"></td>
+<td width="25%" align="center" valign="bottom"><b>3D kinetic type</b><br><img src="docs/gallery/type3d.gif" width="100%" alt="3D kinetic type"></td>
+<td width="25%" align="center" valign="bottom"><b>Floating UI cards</b><br><img src="docs/gallery/uicards.gif" width="100%" alt="Floating UI cards"></td>
+<td width="25%" align="center" valign="bottom"><b>Data sculpture</b><br><img src="docs/gallery/datascape.gif" width="100%" alt="Data sculpture"></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="bottom"><b>Globe routes</b><br><img src="docs/gallery/globe.gif" width="100%" alt="Globe routes"></td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
 ## Install
 
 Pick one.
@@ -125,6 +186,7 @@ Ask your agent for a video. Name a style if you already know it, or let it sugge
 - "Make a sand-art video of our company's history"
 - "Compare our two plans in the arcade style"
 - "Make a comic-style launch video for our app"
+- "Make a 20-second video about our API in the glass and chrome style"
 
 A higher reasoning effort for the agent tends to give more detailed motion.
 
@@ -135,10 +197,11 @@ A higher reasoning effort for the agent tends to give more detailed motion.
 | `SKILL.md` | Workflow: design, research, and format → a short plan → build → render |
 | `.claude-plugin/plugin.json` | Claude Code plugin manifest (the skill stays at the repo root) |
 | `template/kit.js` | Render contract: canvas setup, scene timing, frame rendering, font loading, motion blur |
-| `template/render.mjs` | Deterministic frame capture with parallel pages, piped to ffmpeg, with the audio track muxed in |
+| `template/render.mjs` | Deterministic frame capture with parallel pages, piped to ffmpeg, with the audio track muxed in; `check` verifies that frames do not depend on draw order. WebGL runs on the graphics card when there is one (`GPU=0` turns that off) |
 | `references/` | Kit API |
 | `references/styles/` | One guide per style, each with a Signature table |
-| `scripts/` | Font download, logo background cleanup, contact sheets, reference sheets against the original, music and sound synthesis, beat detection |
+| `scripts/` | Font download, logo background cleanup, contact sheets, reference sheets against the original, music and sound synthesis, beat detection, and `review.py`, which measures a finished MP4 (length, frozen stretches, one-frame flashes, loudness) and tiles review sheets |
+| `evals/` | Tasks and a runner that hands a fresh agent only this skill, then measures what it made |
 
 Fonts are downloaded at build time from Google Fonts and jsDelivr (SIL Open Font License and Apache 2.0) and are not bundled.
 
