@@ -24,7 +24,7 @@ An agent skill that researches a topic and turns it into a short video drawn ent
 
 ## Gallery
 
-A few seconds from an example in each style. Every example is a video about this skill, made by a fresh agent with only this skill; the full MP4s are in the [latest release](https://github.com/Changroro/code-video/releases/latest). New styles are added over time, and pull requests for new ones are welcome (see [Contributing](#contributing)).
+A few seconds from an example in each style. Every example is a video about this skill, made by a fresh agent with only this skill. New styles are added over time, and pull requests for new ones are welcome (see [Contributing](#contributing)).
 
 The brand-style presets borrow only the public design language of each site; this project is not affiliated with those companies.
 
